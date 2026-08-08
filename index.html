@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nexo Arts — Design que destaca</title>
+<meta name="description" content="Nexo Arts — artes digitais para futebol, games, creators e redes sociais.">
+<style>
+:root{
+  --bg:#070910;--panel:#0e1220;--panel2:#131829;--text:#f7f8ff;--muted:#a9b0c2;
+  --line:#252b3c;--purple:#8b5cf6;--green:#28d7a3;--shadow:0 22px 70px #0008;
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at 80% -10%,#38206c 0,transparent 35%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+a{text-decoration:none;color:inherit}.wrap{width:min(1160px,92%);margin:auto}
+nav{height:78px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:950;font-size:25px;letter-spacing:-1.2px}.logo i{font-style:normal;color:var(--green)}
+.nav{display:flex;gap:24px;color:var(--muted);font-size:14px}.nav a:hover{color:white}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 18px;border-radius:13px;background:linear-gradient(135deg,var(--purple),#b24cff);font-weight:850;box-shadow:0 12px 32px #8b5cf633}
+.btn.alt{background:transparent;border:1px solid var(--line);box-shadow:none}
+.hero{padding:72px 0 82px;display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+.tag{font-size:12px;font-weight:900;letter-spacing:2px;text-transform:uppercase;color:var(--green)}
+h1{font-size:clamp(46px,7vw,82px);line-height:.96;letter-spacing:-4px;margin:15px 0 20px}
+.hero p{font-size:19px;line-height:1.65;color:var(--muted);max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero-img{height:520px;border-radius:30px;overflow:hidden;border:1px solid #ffffff18;box-shadow:var(--shadow);position:relative;background:#151a2b}
+.hero-img img{width:100%;height:100%;object-fit:cover;display:block}.hero-img:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#050711aa,transparent 55%)}
+.hero-card{position:absolute;z-index:2;left:22px;right:22px;bottom:22px;padding:18px;border-radius:18px;background:#080a12c9;backdrop-filter:blur(12px);border:1px solid #ffffff18}
+.hero-card b{font-size:22px}.hero-card span{display:block;color:#c2c7d5;margin-top:4px}
+section{padding:78px 0}.head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:30px}
+h2{font-size:42px;letter-spacing:-2px;margin:7px 0 0}.head p{color:var(--muted);max-width:520px;line-height:1.55}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{overflow:hidden;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:22px}
+.card img{width:100%;height:210px;object-fit:cover;display:block}.card-body{padding:22px}.card h3{margin:0 0 8px;font-size:21px}.card p{margin:0;color:var(--muted);line-height:1.55}
+.portfolio{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.work{height:300px;position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#151a28}
+.work img{width:100%;height:100%;object-fit:cover;display:block;transition:.35s}.work:hover img{transform:scale(1.05)}
+.work:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#050711e8 0,transparent 65%)}
+.work-info{position:absolute;z-index:2;left:20px;right:20px;bottom:20px}.work-info b{font-size:20px}.work-info span{display:block;color:#c5cad7;margin-top:4px}
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.price{padding:28px;border:1px solid var(--line);border-radius:22px;background:var(--panel)}
+.price.featured{border-color:#8b5cf677;box-shadow:0 20px 60px #8b5cf61a}.price h3{margin:0;font-size:22px}.price strong{display:block;font-size:34px;margin:18px 0 8px}.price p{color:var(--muted);line-height:1.55}
+.cta{display:flex;justify-content:space-between;align-items:center;gap:30px;padding:42px;border-radius:28px;border:1px solid var(--line);background:linear-gradient(135deg,#18112f,#0c2922)}
+.cta p{color:var(--muted);line-height:1.55;max-width:600px}
+.note{font-size:12px;color:#81899c;margin-top:14px}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:13px}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:45px}.hero-img{height:390px}.nav{display:none}.grid3,.portfolio,.prices{grid-template-columns:1fr 1fr}.cta{display:block}}
+@media(max-width:560px){.grid3,.portfolio,.prices{grid-template-columns:1fr}h1{letter-spacing:-2.5px}.hero-img{height:330px}.head{display:block}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <a class="logo" href="#">Nexo <i>Arts</i></a>
+  <div class="nav"><a href="#servicos">Serviços</a><a href="#portfolio">Portfólio</a><a href="#precos">Preços</a></div>
+  <a class="btn" href="#contato">Pedir arte</a>
+</nav>
+
+<section class="hero">
+  <div>
+    <div class="tag">Design • IA • Criatividade</div>
+    <h1>Uma ideia. Uma arte. <span style="color:var(--green)">Seu estilo.</span></h1>
+    <p>Artes digitais para quem quer chamar atenção: futebol, games, thumbnails, posts, banners e wallpapers personalizados.</p>
+    <div class="actions"><a class="btn" href="#contato">Quero minha arte</a><a class="btn alt" href="#portfolio">Ver portfólio</a></div>
+  </div>
+  <div class="hero-img">
+    <img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1200&q=85" alt="Quadra de basquete com iluminação dramática">
+    <div class="hero-card"><b>Design feito para destacar.</b><span>Futebol • Games • Creators • Social</span></div>
+  </div>
+</section>
+
+<section id="servicos">
+<div class="head"><div><div class="tag">Serviços</div><h2>Escolha seu nicho.</h2></div><p>Você manda a ideia e as referências. A Nexo transforma isso em uma peça visual pronta para usar.</p></div>
+<div class="grid3">
+  <article class="card"><img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=900&q=85" alt="Futebol em campo"><div class="card-body"><h3>⚽ Futebol</h3><p>Posters, matchday, artes de campeonato, escalações e divulgação.</p></div></article>
+  <article class="card"><img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=85" alt="Setup gamer"><div class="card-body"><h3>🎮 Games</h3><p>Thumbnails, banners, wallpapers e peças com estética gamer.</p></div></article>
+  <article class="card"><img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=900&q=85" alt="Mesa com trabalho de design"><div class="card-body"><h3>📱 Social & Creators</h3><p>Posts, capas e banners para deixar seu conteúdo mais profissional.</p></div></article>
+</div>
+</section>
+
+<section id="portfolio">
+<div class="head"><div><div class="tag">Portfólio</div><h2>Veja o estilo.</h2></div><p>Estes são exemplos visuais para a versão 2.0. Depois, substitua-os pelas suas próprias artes e projetos.</p></div>
+<div class="portfolio">
+  <div class="work"><img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=900&q=85" alt="Jogadores de futebol"><div class="work-info"><b>Matchday</b><span>Poster esportivo</span></div></div>
+  <div class="work"><img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=900&q=85" alt="Setup de computador gamer"><div class="work-info"><b>Gaming Night</b><span>Arte gamer</span></div></div>
+  <div class="work"><img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=900&q=85" alt="Jogo de basquete"><div class="work-info"><b>Game Day</b><span>Arte esportiva</span></div></div>
+  <div class="work"><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=85" alt="Notebook e trabalho criativo"><div class="work-info"><b>Creator Pack</b><span>Social media</span></div></div>
+  <div class="work"><img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=900&q=85" alt="Videogame retrô"><div class="work-info"><b>Retro Drop</b><span>Gaming visual</span></div></div>
+  <div class="work"><img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=85" alt="Ambiente de trabalho"><div class="work-info"><b>Brand Kit</b><span>Identidade visual</span></div></div>
+</div>
+</section>
+
+<section id="precos">
+<div class="head"><div><div class="tag">Preços</div><h2>Comece pequeno.</h2></div><p>Valores iniciais de demonstração. Ajuste conforme seu portfólio, qualidade e demanda.</p></div>
+<div class="prices">
+  <div class="price"><h3>Arte simples</h3><strong>R$10</strong><p>Uma peça personalizada para post ou divulgação.</p></div>
+  <div class="price featured"><h3>Arte personalizada</h3><strong>R$20</strong><p>Mais detalhes, referências e direção visual.</p></div>
+  <div class="price"><h3>Pacote 5 artes</h3><strong>R$70</strong><p>Para quem quer manter um perfil com visual consistente.</p></div>
+</div>
+</section>
+
+<section id="contato">
+<div class="cta">
+  <div><div class="tag">Contato</div><h2>Tem uma ideia?</h2><p>Mande uma mensagem contando o tipo de arte, o estilo e para onde ela será usada.</p><div class="note">Contato: configure aqui um e-mail ou contato administrado por um responsável.</div></div>
+  <a class="btn" href="mailto:SEUEMAIL@EXEMPLO.COM?subject=Pedido%20de%20arte%20-%20Nexo%20Arts">Pedir minha arte</a>
+</div>
+</section>
+
+<footer>© 2026 Nexo Arts • Design digital. Imagens de demonstração externas usadas apenas para compor o layout.</footer>
+</div>
+</body>
+</html>
